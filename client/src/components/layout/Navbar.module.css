@@ -1,0 +1,51 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: var(--nav-h);
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1.5px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.logo {
+  display: flex; align-items: center; gap: 10px;
+  font-family: 'Syne', sans-serif;
+  font-size: 22px; font-weight: 800;
+  color: var(--violet); letter-spacing: -0.5px;
+}
+.logoIcon {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--violet), var(--pink));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+
+.right { display: flex; align-items: center; gap: 12px; }
+
+.notifBtn {
+  position: relative; width: 38px; height: 38px;
+  border-radius: 50%; border: 1.5px solid var(--border);
+  background: var(--white); display: flex; align-items: center; justify-content: center;
+  font-size: 18px; transition: all 0.15s;
+}
+.notifBtn:hover { border-color: var(--violet); background: var(--lavender-light); }
+.notifDot {
+  position: absolute; top: 4px; right: 4px;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--pink); border: 2px solid white;
+}
+
+.userInfo {
+  display: flex; align-items: center; gap: 10px;
+  padding: 4px 4px 4px 12px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-pill);
+  background: var(--white); transition: all 0.15s; cursor: pointer;
+}
+.userInfo:hover { border-color: var(--violet); background: var(--lavender-light); }
+.userMeta { display: flex; flex-direction: column; align-items: flex-end; }
+.userName { font-size: 13px; font-weight: 600; color: var(--text-primary); }
+.userXp { font-size: 11px; color: var(--violet); font-weight: 500; }

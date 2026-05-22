@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --lavender: #D3D3FF;
+  --violet: #9400D3;
+  --mauve: #D8BFD8;
+  --pink: #ED80E9;
+  --violet-dark: #6B00A0;
+  --violet-deep: #3A0060;
+  --lavender-light: #EEEEFF;
+  --mauve-light: #F5EEF5;
+  --pink-light: #FEF0FE;
+  --white: #FFFFFF;
+  --bg: #F8F5FF;
+  --bg-card: #FFFFFF;
+  --text-primary: #160030;
+  --text-secondary: #5A2080;
+  --text-muted: #9B8AB0;
+  --border: #E8DEFF;
+  --border-strong: #C9B8EE;
+  --success: #22c55e;
+  --warning: #f59e0b;
+  --error: #ef4444;
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 100px;
+  --shadow-sm: 0 1px 4px rgba(100,0,180,0.07);
+  --shadow: 0 4px 16px rgba(100,0,180,0.10);
+  --shadow-lg: 0 8px 32px rgba(100,0,180,0.14);
+  --nav-h: 64px;
+  --bottom-h: 72px;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text-primary); min-height: 100vh; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+h1,h2,h3,h4,h5,h6 { font-family: 'Syne', sans-serif; line-height: 1.2; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+input,textarea,select { font-family: 'DM Sans', sans-serif; }
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--lavender-light); }
+::-webkit-scrollbar-thumb { background: var(--lavender); border-radius: 10px; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+.gradient-text { background: linear-gradient(135deg, var(--violet), var(--pink)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+@keyframes float { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+@keyframes spin { to { transform:rotate(360deg); } }
+@keyframes slideUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+@keyframes shimmer { 0% { background-position:-400px 0; } 100% { background-position:400px 0; } }
+@keyframes ringPulse { 0% { box-shadow:0 0 0 0 rgba(148,0,211,0.4); } 70% { box-shadow:0 0 0 20px rgba(148,0,211,0); } 100% { box-shadow:0 0 0 0 rgba(148,0,211,0); } }
+
+.animate-fadeUp { animation: fadeUp 0.4s ease both; }
+.animate-fadeIn { animation: fadeIn 0.3s ease both; }
+.animate-float  { animation: float 3s ease-in-out infinite; }
+.animate-spin   { animation: spin 1s linear infinite; }
+.animate-slideUp{ animation: slideUp 0.35s ease both; }
+.delay-1 { animation-delay:0.05s; } .delay-2 { animation-delay:0.10s; } .delay-3 { animation-delay:0.15s; } .delay-4 { animation-delay:0.20s; } .delay-5 { animation-delay:0.25s; }
+
+.skeleton { background: linear-gradient(90deg, var(--lavender-light) 25%, var(--lavender) 50%, var(--lavender-light) 75%); background-size:400px 100%; animation:shimmer 1.4s infinite; border-radius:var(--radius-sm); }
